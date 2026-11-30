@@ -6,10 +6,10 @@ tags:
 repository: https://github.com/gardener/gardener-extension-provider-alicloud
 icon: https://gardener.cloud/lp/platforms/alibaba-cloud.svg
 addedAt: 2026-11-12T14:49:07.138Z
-version: v1.75.0
+version: v1.75.1
 github:
   stars: 9
-  lastCommit: 2026-11-29T09:45:47Z
+  lastCommit: 2026-11-30T09:57:00Z
   language: Go
   license:
     name: Apache License 2.0
@@ -85,6 +85,17 @@ github:
     htmlUrl: https://github.com/gardener/gardener-extension-provider-alicloud/blob/master/README.md
     rawUrl: https://raw.githubusercontent.com/gardener/gardener-extension-provider-alicloud/master/README.md
 apiCompatibility:
+  v1.75.1:
+    gardener:
+      version: 1.154.0
+      from: 1.149.5
+      to: 1.154.6
+      breaking_on_lower:
+        - 1.148.5 removes fields
+          Spec.Pools.KubeletConfig.ImagePullCredentialsVerificationPolicy,
+          Spec.Pools.KubeletConfig.PreloadedImagesVerificationAllowlist from
+          Worker
+      breaking_on_higher: null
   v1.75.0:
     gardener:
       version: 1.154.0
@@ -97,6 +108,7 @@ apiCompatibility:
           Worker
       breaking_on_higher: null
 compatibility:
+  v1.75.1: {}
   v1.75.0: {}
   v1.74.0: {}
   v1.73.0: {}
