@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:49:23.443Z
 version: v0.8.1
 github:
   stars: 6
-  lastCommit: 2026-11-25T04:56:46Z
+  lastCommit: 2026-12-01T09:45:56Z
   language: Go
   license:
     name: Apache License 2.0
@@ -78,7 +78,7 @@ github:
 
       ## Licensing
 
-      Copyright 2025 SAP SE or an SAP affiliate company and IronCore contributors. Please see our [LICENSE](LICENSE) for
+      Copyright 2025 Contributors to the IronCore project. Please see our [LICENSE](LICENSE) for
       copyright and license information. Detailed information including third-party components and their licensing/copyright
       information is available [via the REUSE tool](https://api.reuse.software/info/github.com/ironcore-dev/gardener-extension-provider-ironcore).
     path: README.md
