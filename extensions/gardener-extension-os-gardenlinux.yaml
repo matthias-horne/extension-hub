@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:48:59.527Z
 version: v0.52.0
 github:
   stars: 9
-  lastCommit: 2026-12-04T08:56:48Z
+  lastCommit: 2026-12-08T02:42:00Z
   language: Go
   license:
     name: Apache License 2.0
@@ -126,7 +126,7 @@ apiCompatibility:
     gardener:
       version: 1.155.1
       from: 1.155.1
-      to: 1.155.1
+      to: 1.155.2
       breaking_on_lower:
         - "1.154.6 changes fields in OperatingSystemConfig:
           Spec.Files.Permissions: *int32 -> *uint32"

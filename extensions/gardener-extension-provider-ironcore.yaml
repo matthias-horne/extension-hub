@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:49:23.443Z
 version: v0.8.1
 github:
   stars: 6
-  lastCommit: 2026-12-02T12:21:09Z
+  lastCommit: 2026-12-08T09:09:00Z
   language: Go
   license:
     name: Apache License 2.0
@@ -89,7 +89,7 @@ apiCompatibility:
     gardener:
       version: 1.153.0
       from: 1.149.5
-      to: 1.154.6
+      to: 1.155.2
       breaking_on_lower:
         - 1.148.5 removes fields
           Spec.Pools.KubeletConfig.ImagePullCredentialsVerificationPolicy,

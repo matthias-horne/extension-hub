@@ -8,24 +8,24 @@ tags:
 repository: https://github.com/metal-stack/gardener-extension-audit
 manifestRegistry: ghcr.io/metal-stack/extensions/gardener-extension-audit
 addedAt: 2026-11-12T14:47:02.748Z
-version: v0.7.2
+version: v0.8.0
 extension:
   apiVersion: operator.gardener.cloud/v1alpha1
   kind: Extension
   metadata:
     name: audit
     annotations:
-      extension.garden.cloud/manifest: ghcr.io/metal-stack/extensions/gardener-extension-audit:v0.7.2
+      extension.garden.cloud/manifest: ghcr.io/metal-stack/extensions/gardener-extension-audit:v0.8.0
   spec:
     deployment:
       extension:
         helm:
           ociRepository:
-            ref: ghcr.io/metal-stack/charts/gardener-extension-audit:v0.7.2
+            ref: ghcr.io/metal-stack/charts/gardener-extension-audit:v0.8.0
         runtimeClusterValues:
           image:
             repository: ghcr.io/metal-stack/gardener-extension-audit
-            tag: v0.7.2
+            tag: v0.8.0
             pullPolicy: IfNotPresent
           replicaCount: 1
           resources: {}
@@ -55,7 +55,7 @@ extension:
         values:
           image:
             repository: ghcr.io/metal-stack/gardener-extension-audit
-            tag: v0.7.2
+            tag: v0.8.0
             pullPolicy: IfNotPresent
           replicaCount: 1
           resources: {}
@@ -92,7 +92,7 @@ extension:
         type: audit
 github:
   stars: 3
-  lastCommit: 2026-11-30T07:43:09Z
+  lastCommit: 2026-12-08T13:44:54Z
   language: Go
   license:
     name: MIT License
@@ -153,6 +153,19 @@ github:
     htmlUrl: https://github.com/metal-stack/gardener-extension-audit/blob/main/README.md
     rawUrl: https://raw.githubusercontent.com/metal-stack/gardener-extension-audit/main/README.md
 apiCompatibility:
+  v0.8.0:
+    gardener:
+      version: 1.146.6
+      from: 1.137.7
+      to: 1.155.2
+      breaking_on_lower: null
+      breaking_on_higher: null
+    kubernetes:
+      version: 0.37.1
+      from: 0.34.13
+      to: 0.37.1
+      breaking_on_lower: null
+      breaking_on_higher: null
   v0.7.2:
     gardener:
       version: 1.146.6
@@ -180,6 +193,16 @@ apiCompatibility:
       breaking_on_lower: null
       breaking_on_higher: null
 compatibility:
+  v0.8.0:
+    requires: {}
+    supportedFeatures: []
+    builtWith:
+      gardener/gardener: v1.146.6
+    testedWith:
+      gardener/gardener: v1.148.5
+      kubernetesVersions:
+        - 1.36
+        - 1.32
   v0.7.2:
     requires: {}
     supportedFeatures: []
