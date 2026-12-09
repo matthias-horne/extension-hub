@@ -6,10 +6,10 @@ tags:
 repository: https://github.com/gardener/gardener-extension-runtime-gvisor
 icon: https://avatars.githubusercontent.com/u/51218664?v=4
 addedAt: 2026-11-12T14:49:39.377Z
-version: v0.51.0
+version: v0.52.0
 github:
   stars: 6
-  lastCommit: 2026-12-08T14:35:09Z
+  lastCommit: 2026-12-09T15:46:51Z
   language: Go
   license:
     name: Apache License 2.0
@@ -230,6 +230,13 @@ github:
     htmlUrl: https://github.com/gardener/gardener-extension-runtime-gvisor/blob/master/README.md
     rawUrl: https://raw.githubusercontent.com/gardener/gardener-extension-runtime-gvisor/master/README.md
 apiCompatibility:
+  v0.52.0:
+    gardener:
+      version: 1.156.0
+      from: 1.137.7
+      to: 1.156.0
+      breaking_on_lower: null
+      breaking_on_higher: null
   v0.51.0:
     gardener:
       version: 1.155.0
@@ -238,6 +245,7 @@ apiCompatibility:
       breaking_on_lower: null
       breaking_on_higher: null
 compatibility:
+  v0.52.0: {}
   v0.51.0: {}
   v0.50.0: {}
   v0.49.0: {}

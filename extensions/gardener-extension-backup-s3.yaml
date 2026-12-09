@@ -161,9 +161,78 @@ apiCompatibility:
       breaking_on_higher: null
     kubernetes:
       version: 0.37.2
-      from: 0.34.13
+      from: 0.37.2
       to: 0.37.2
-      breaking_on_lower: null
+      breaking_on_lower:
+        - |-
+          k8s 1.36.8: Pulled: ghcr.io/metal-stack/charts/gardener-extension-backup-s3:v0.9.2
+          Digest: sha256:e259cf72fb505df35e9b59b36405351b1e015ff5c2169611198a0d2096176eae
+          {
+            "resources": [
+              {
+                "filename": "stdin",
+                "kind": "ClusterRole",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "rbac.authorization.k8s.io/v1",
+                "status": "statusError",
+                "msg": "could not find schema for ClusterRole"
+              },
+              {
+                "filename": "stdin",
+                "kind": "ServiceAccount",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "v1",
+                "status": "statusError",
+                "msg": "could not find schema for ServiceAccount"
+              },
+              {
+                "filename": "stdin",
+                "kind": "ConfigMap",
+                "name": "release-name-gardener-extension-backup-s3-configmap",
+                "version": "v1",
+                "status": "statusError",
+                "msg": "could not find schema for ConfigMap"
+              },
+              {
+                "filename": "stdin",
+                "kind": "ClusterRoleBinding",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "rbac.authorization.k8s.io/v1",
+                "status": "statusError",
+                "msg": "could not find schema for ClusterRoleBinding"
+              },
+              {
+                "filename": "stdin",
+                "kind": "Service",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "v1",
+                "status": "statusError",
+                "msg": "could not find schema for Service"
+              },
+              {
+                "filename": "stdin",
+                "kind": "Deployment",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "apps/v1",
+                "status": "statusError",
+                "msg": "could not find schema for Deployment"
+              },
+              {
+                "filename": "stdin",
+                "kind": "PodDisruptionBudget",
+                "name": "release-name-gardener-extension-backup-s3",
+                "version": "policy/v1",
+                "status": "statusError",
+                "msg": "could not find schema for PodDisruptionBudget"
+              }
+            ],
+            "summary": {
+              "valid": 0,
+              "invalid": 0,
+              "errors": 7,
+              "skipped": 0
+            }
+          }
       breaking_on_higher: null
   v0.9.1:
     gardener:
