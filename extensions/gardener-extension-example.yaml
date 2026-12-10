@@ -245,62 +245,9 @@ apiCompatibility:
       breaking_on_higher: null
     kubernetes:
       version: 0.37.1
-      from: 0.37.1
+      from: 0.34.13
       to: 0.37.1
-      breaking_on_lower:
-        - |-
-          k8s 1.36.8: Pulled: ghcr.io/matthias-horne/charts/gardener-extension-example:0.0.4
-          Digest: sha256:037ccaa957a2f2b48a128e3a96608b04c524610bd1bcc8dbceb1bcaf34037557
-          {
-            "resources": [
-              {
-                "filename": "stdin",
-                "kind": "ServiceAccount",
-                "name": "gardener-extension-example",
-                "version": "v1",
-                "status": "statusError",
-                "msg": "could not find schema for ServiceAccount"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ClusterRoleBinding",
-                "name": "gardener-extension-example",
-                "version": "rbac.authorization.k8s.io/v1",
-                "status": "statusError",
-                "msg": "could not find schema for ClusterRoleBinding"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ClusterRole",
-                "name": "gardener-extension-example",
-                "version": "rbac.authorization.k8s.io/v1",
-                "status": "statusError",
-                "msg": "could not find schema for ClusterRole"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ConfigMap",
-                "name": "gardener-extension-example-configmap",
-                "version": "v1",
-                "status": "statusError",
-                "msg": "could not find schema for ConfigMap"
-              },
-              {
-                "filename": "stdin",
-                "kind": "Deployment",
-                "name": "gardener-extension-example",
-                "version": "apps/v1",
-                "status": "statusError",
-                "msg": "could not find schema for Deployment"
-              }
-            ],
-            "summary": {
-              "valid": 0,
-              "invalid": 0,
-              "errors": 5,
-              "skipped": 0
-            }
-          }
+      breaking_on_lower: null
       breaking_on_higher: null
 compatibility:
   v0.0.4:

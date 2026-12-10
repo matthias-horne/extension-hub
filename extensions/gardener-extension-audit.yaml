@@ -162,70 +162,9 @@ apiCompatibility:
       breaking_on_higher: null
     kubernetes:
       version: 0.37.1
-      from: 0.37.1
+      from: 0.34.13
       to: 0.37.1
-      breaking_on_lower:
-        - |-
-          k8s 1.36.8: Pulled: ghcr.io/metal-stack/charts/gardener-extension-audit:v0.8.0
-          Digest: sha256:c430b731ef0e2332f2a57126f453c9488381718d5e0600a67de95ecc23bef611
-          {
-            "resources": [
-              {
-                "filename": "stdin",
-                "kind": "ClusterRole",
-                "name": "gardener-extension-audit",
-                "version": "rbac.authorization.k8s.io/v1",
-                "status": "statusError",
-                "msg": "could not find schema for ClusterRole"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ClusterRoleBinding",
-                "name": "gardener-extension-audit",
-                "version": "rbac.authorization.k8s.io/v1",
-                "status": "statusError",
-                "msg": "could not find schema for ClusterRoleBinding"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ServiceAccount",
-                "name": "gardener-extension-audit",
-                "version": "v1",
-                "status": "statusError",
-                "msg": "could not find schema for ServiceAccount"
-              },
-              {
-                "filename": "stdin",
-                "kind": "ConfigMap",
-                "name": "gardener-extension-audit-configmap",
-                "version": "v1",
-                "status": "statusError",
-                "msg": "could not find schema for ConfigMap"
-              },
-              {
-                "filename": "stdin",
-                "kind": "Service",
-                "name": "gardener-extension-audit",
-                "version": "v1",
-                "status": "statusError",
-                "msg": "could not find schema for Service"
-              },
-              {
-                "filename": "stdin",
-                "kind": "Deployment",
-                "name": "gardener-extension-audit",
-                "version": "apps/v1",
-                "status": "statusError",
-                "msg": "could not find schema for Deployment"
-              }
-            ],
-            "summary": {
-              "valid": 0,
-              "invalid": 0,
-              "errors": 6,
-              "skipped": 0
-            }
-          }
+      breaking_on_lower: null
       breaking_on_higher: null
   v0.7.2:
     gardener:
