@@ -10,7 +10,7 @@ addedAt: 2026-11-12T22:25:43.062Z
 version: v0.5.10
 github:
   stars: 1
-  lastCommit: 2026-12-10T15:37:01Z
+  lastCommit: 2026-12-11T19:35:11Z
   language: Go
   license:
     name: Apache License 2.0
@@ -54,6 +54,32 @@ github:
       *   **Service Account Auth Plugin (`gdc-sa-auth-plugin`)**: Executable
       credential plugin for Kubernetes client authentication with GDC service
       accounts.
+
+
+      ## Image Verification & Digest Pinning
+
+
+      `imagevector/images.yaml` pins every image by SHA256 digest
+      (`<tag>@sha256:<digest>`).
+
+
+      The CSI images default to the GDC system artifact registry
+      (`harbor.org.internal/library/kvcsi/`), at the tags and digests the
+      release pipeline tests. They follow the GDC release, so set the tags and
+      digests of your GDC version through `imageVectorOverwrite`. Pin every
+      override, and the `image.tag` of the `extension-provider` and
+      `extension-admission` charts, by digest (`<tag>@sha256:<digest>` or
+      `sha256:<digest>`) instead of a mutable tag:
+
+
+      ```yaml
+
+      imageVectorOverwrite: |
+        images:
+        - name: csi-driver
+          repository: harbor.org.internal/library/kvcsi/kvcsi-driver-gdch
+          tag: "v0.0.0-gke.48@sha256:<64-hex-digest>"
+      ```
 
 
       ## Development & Build Workflow
