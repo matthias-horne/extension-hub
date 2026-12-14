@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:49:23.443Z
 version: v0.8.1
 github:
   stars: 6
-  lastCommit: 2026-12-12T22:12:14Z
+  lastCommit: 2026-12-14T09:39:36Z
   language: Go
   license:
     name: Apache License 2.0
