@@ -4,10 +4,10 @@ tags:
   - Infrastructure
 repository: https://github.com/stackitcloud/gardener-extension-provider-stackit
 addedAt: 2026-11-12T14:49:32.821Z
-version: v2.31.0
+version: v2.32.0
 github:
   stars: 23
-  lastCommit: 2026-12-14T16:32:53Z
+  lastCommit: 2026-12-15T20:55:26Z
   language: Go
   license:
     name: Apache License 2.0
@@ -61,10 +61,12 @@ github:
     htmlUrl: https://github.com/stackitcloud/gardener-extension-provider-stackit/blob/main/README.md
     rawUrl: https://raw.githubusercontent.com/stackitcloud/gardener-extension-provider-stackit/main/README.md
 apiCompatibility:
+  v2.32.0: {}
   v2.31.0: {}
   v2.30.0: {}
   v2.28.0: {}
 compatibility:
+  v2.32.0: {}
   v2.31.0: {}
   v2.30.0: {}
   v2.29.0: {}
