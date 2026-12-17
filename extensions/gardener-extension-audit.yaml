@@ -163,7 +163,7 @@ apiCompatibility:
     kubernetes:
       version: 0.37.1
       from: 0.34.13
-      to: 0.37.1
+      to: 0.37.4
       breaking_on_lower: null
       breaking_on_higher: null
   v0.7.2:
