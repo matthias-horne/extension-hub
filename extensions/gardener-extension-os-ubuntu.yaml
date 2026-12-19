@@ -97,10 +97,10 @@ apiCompatibility:
   v1.44.0:
     gardener:
       version: 1.156.0
-      from: 1.155.2
+      from: 1.155.3
       to: 1.156.0
       breaking_on_lower:
-        - "1.154.6 changes fields in OperatingSystemConfig:
+        - "1.154.7 changes fields in OperatingSystemConfig:
           Spec.Files.Permissions: *int32 -> *uint32"
       breaking_on_higher: null
   v1.43.0:
