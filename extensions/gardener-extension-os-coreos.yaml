@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:48:57.747Z
 version: v1.35.0
 github:
   stars: 6
-  lastCommit: 2026-12-22T07:50:38Z
+  lastCommit: 2026-12-23T07:43:22Z
   language: Go
   license:
     name: Apache License 2.0
@@ -121,7 +121,7 @@ apiCompatibility:
       to: 1.154.7
       breaking_on_lower: null
       breaking_on_higher:
-        - "1.155.3 changes fields in OperatingSystemConfig:
+        - "1.155.4 changes fields in OperatingSystemConfig:
           Spec.Files.Permissions: *uint32 -> *int32"
 compatibility:
   v1.35.0: {}

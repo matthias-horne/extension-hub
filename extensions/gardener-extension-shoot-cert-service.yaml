@@ -4,10 +4,10 @@ tags:
   - Security
 repository: https://github.com/gardener/gardener-extension-shoot-cert-service
 addedAt: 2026-11-12T14:49:43.046Z
-version: v1.67.0
+version: v1.68.0
 github:
   stars: 17
-  lastCommit: 2026-12-22T07:46:50Z
+  lastCommit: 2026-12-23T07:55:20Z
   language: Go
   license:
     name: Apache License 2.0
@@ -90,6 +90,15 @@ github:
     htmlUrl: https://github.com/gardener/gardener-extension-shoot-cert-service/blob/master/README.md
     rawUrl: https://raw.githubusercontent.com/gardener/gardener-extension-shoot-cert-service/master/README.md
 apiCompatibility:
+  v1.68.0:
+    gardener:
+      version: 1.156.0
+      from: 1.156.0
+      to: 1.156.0
+      breaking_on_lower:
+        - 1.155.4 removes fields Spec.Components, Spec.Components.Name,
+          Spec.Components.ProviderConfig, Spec.Components.Version from Extension
+      breaking_on_higher: null
   v1.67.0:
     gardener:
       version: 1.155.0
@@ -98,6 +107,7 @@ apiCompatibility:
       breaking_on_lower: null
       breaking_on_higher: null
 compatibility:
+  v1.68.0: {}
   v1.67.0: {}
   v1.66.0: {}
   v1.65.0: {}

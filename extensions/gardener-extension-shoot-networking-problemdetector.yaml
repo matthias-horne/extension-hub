@@ -8,7 +8,7 @@ addedAt: 2026-11-12T14:49:54.881Z
 version: v0.35.0
 github:
   stars: 4
-  lastCommit: 2026-12-21T22:12:49Z
+  lastCommit: 2026-12-23T01:05:16Z
   language: Go
   license:
     name: Apache License 2.0
@@ -97,7 +97,7 @@ apiCompatibility:
       from: 1.156.0
       to: 1.156.0
       breaking_on_lower:
-        - 1.155.3 removes fields Spec.Components, Spec.Components.Name,
+        - 1.155.4 removes fields Spec.Components, Spec.Components.Name,
           Spec.Components.ProviderConfig, Spec.Components.Version from Extension
       breaking_on_higher: null
   v0.34.1:
