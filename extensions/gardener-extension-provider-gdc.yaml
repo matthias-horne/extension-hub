@@ -7,10 +7,10 @@ tags:
 repository: https://github.com/Gardener/gardener-extension-provider-gdc
 icon: https://www.gstatic.com/devrel-devsite/prod/v0bdbebc1f01a38de21004f32be4e375582bd633675ce8e19f11ee677174d47b4/clouddocs/images/icons/products/distributed-cloud-color.svg
 addedAt: 2026-11-12T22:25:43.062Z
-version: v0.5.10
+version: v0.5.11
 github:
   stars: 1
-  lastCommit: 2026-12-22T23:07:52Z
+  lastCommit: 2026-12-29T01:34:31Z
   language: Go
   license:
     name: Apache License 2.0
@@ -228,8 +228,10 @@ github:
     htmlUrl: https://github.com/gardener/gardener-extension-provider-gdc/blob/main/README.md
     rawUrl: https://raw.githubusercontent.com/gardener/gardener-extension-provider-gdc/main/README.md
 apiCompatibility:
+  v0.5.11: {}
   v0.5.10: {}
 compatibility:
+  v0.5.11: {}
   v0.5.10: {}
   v0.5.9: {}
   v0.5.8: {}
